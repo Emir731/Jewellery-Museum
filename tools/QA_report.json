@@ -1,0 +1,138 @@
+{
+ "01_Gulyaka": {
+  "status": "OK",
+  "size_mm": [
+   90.0,
+   135.9,
+   12.1
+  ],
+  "triangles": 26676
+ },
+ "02_Asyk": {
+  "status": "OK",
+  "size_mm": [
+   94.1,
+   152.6,
+   8.5
+  ],
+  "triangles": 17236
+ },
+ "03_Bukaw": {
+  "status": "OK",
+  "size_mm": [
+   154.0,
+   163.6,
+   11.6
+  ],
+  "triangles": 29000
+ },
+ "04_Manlaylyk": {
+  "status": "OK",
+  "size_mm": [
+   332.1,
+   67.4,
+   6.4
+  ],
+  "triangles": 76160
+ },
+ "05_Saclyk": {
+  "status": "OK",
+  "size_mm": [
+   52.0,
+   230.3,
+   8.0
+  ],
+  "triangles": 35464
+ },
+ "06_Gulakhalkasy": {
+  "status": "OK",
+  "size_mm": [
+   106.0,
+   97.7,
+   8.8
+  ],
+  "triangles": 26112
+ },
+ "07_Bilezik": {
+  "status": "OK",
+  "size_mm": [
+   73.9,
+   62.2,
+   69.5
+  ],
+  "triangles": 30744
+ },
+ "08_Yuzuk": {
+  "status": "OK",
+  "size_mm": [
+   22.6,
+   26.0,
+   26.2
+  ],
+  "triangles": 5012
+ },
+ "09_Dagdan": {
+  "status": "OK",
+  "size_mm": [
+   124.0,
+   93.2,
+   7.6
+  ],
+  "triangles": 13588
+ },
+ "10_Sacbent": {
+  "status": "OK",
+  "size_mm": [
+   113.0,
+   201.1,
+   10.1
+  ],
+  "triangles": 35472
+ },
+ "11_Gupba": {
+  "status": "OK",
+  "size_mm": [
+   119.0,
+   106.7,
+   119.0
+  ],
+  "triangles": 40960
+ },
+ "12_Egme": {
+  "status": "OK",
+  "size_mm": [
+   163.7,
+   121.6,
+   8.7
+  ],
+  "triangles": 22412
+ },
+ "13_Capraz": {
+  "status": "OK",
+  "size_mm": [
+   116.0,
+   125.6,
+   9.9
+  ],
+  "triangles": 14832
+ },
+ "14_Tumar": {
+  "status": "OK",
+  "size_mm": [
+   116.0,
+   164.0,
+   25.0
+  ],
+  "triangles": 25744
+ },
+ "15_Kemer": {
+  "status": "OK",
+  "size_mm": [
+   278.9,
+   72.0,
+   275.9
+  ],
+  "triangles": 71824
+ },
+ "model_count": 15
+}
