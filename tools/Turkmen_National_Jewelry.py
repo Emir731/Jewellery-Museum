@@ -641,7 +641,14 @@ def bl_main():
 
 # ---------------- entry ----------------
 def make_dirs():
-    d = {k: os.path.join(ROOT, k) for k in ("STL", "GLB", "renders", "closeups")}
+    # Keep generated assets in the museum website's canonical directory layout.
+    project = os.path.dirname(ROOT)
+    d = {
+        "STL": os.path.join(project, "assets", "stl"),
+        "GLB": os.path.join(project, "assets", "models"),
+        "renders": os.path.join(project, "assets", "reference", "renders"),
+        "closeups": os.path.join(project, "assets", "reference", "closeups"),
+    }
     for p in d.values(): os.makedirs(p, exist_ok=True)
     return d
 
